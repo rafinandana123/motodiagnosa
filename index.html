@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sistem pakar diagnosa kerusakan motor matic injeksi.">
+    <meta name="theme-color" content="#c2410c">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23c2410c'/%3E%3Cpath d='M7 21h18M10 21l3-8h6l3 8' stroke='%23fff' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+    <title>Beranda | MotoDiagnosa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500;600;700&family=Radio+Canada+Big:wght@400;500;600;700&family=Red+Hat+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="index" data-access="public" data-root="">
+
+    <div id="siteHeader"></div>
+
+    <main id="main">
+        <section class="hero">
+            <div class="container hero-grid">
+<div>
+                <span class="eyebrow">Sistem pakar bengkel</span>
+                <h1>Temukan sumber kerusakan motor matic lebih cepat.</h1>
+                <p>Pilih motor, centang gejala yang dialami, dan MotoDiagnosa menyusun dugaan kerusakan lengkap dengan urutan pemeriksaannya.</p>
+                <a class="btn btn-primary" id="ctaStart" href="login.html">Mulai diagnosis</a>
+                <a class="btn" href="#cara-kerja">Lihat cara kerja</a>
+            </div>
+<div class="panel-motor" id="heroMotor" aria-hidden="false"></div>
+</div>
+            </section>
+        <section class="section" id="cara-kerja">
+            <div class="container">
+                <h2>Cara kerja</h2>
+                <div class="grid grid-3">
+                    <div class="card reveal"><div class="step-no">1</div><h3>Pilih motor</h3><p class="muted">Cari merk dan seri di katalog, lalu isi data pelanggan dan plat.</p></div>
+                    <div class="card reveal"><div class="step-no">2</div><h3>Centang gejala</h3><p class="muted">Gejala dikelompokkan per sistem: kelistrikan, bahan bakar, sensor, dan CVT.</p></div>
+                    <div class="card reveal"><div class="step-no">3</div><h3>Baca dugaan</h3><p class="muted">Sistem menjalankan Forward Chaining dan menampilkan dugaan beserta jejak penalarannya.</p></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="siteFooter"></div>
+
+    <dialog id="dlg"></dialog>
+    <script src="js/data.js"></script>
+    <script src="js/engine.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
