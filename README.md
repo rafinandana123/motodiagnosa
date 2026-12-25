@@ -107,3 +107,9 @@ motodiagnosa/
 ## Informasi Proyek
 
 Proyek tugas UAS di bidang sistem pakar.
+
+< LIVE DEMO >
+
+ **Website:** https://rafinandana123.github.io/motodiagnosa/
+
+Sistem pakar berbasis web untuk membantu mekanik mendiagnosis kerusakan sepeda motor matic injeksi berdasarkan gejala, menggunakan metode **Forward Chaining**.
