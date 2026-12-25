@@ -1,10 +1,8 @@
-# 🏍️ MotoDiagnosa
+# MotoDiagnosa
 
 Sistem pakar berbasis web untuk membantu mekanik mendiagnosis kerusakan sepeda motor matic injeksi berdasarkan gejala, menggunakan metode **Forward Chaining**.
 
-Studi kasus: bengkel **EgazR Motor, Madiun**.
-
-## ✨ Fitur
+## Fitur
 
 ### Diagnosis
 - Diagnosis berdasarkan gejala, disaring sesuai merek dan seri motor
@@ -27,7 +25,7 @@ Studi kasus: bengkel **EgazR Motor, Madiun**.
 - Mode terang (bawaan) dan mode gelap
 - Tampilan responsif untuk komputer dan HP
 
-## 🧠 Alur Diagnosis
+## Alur Diagnosis
 
 1. Pengguna login, lalu memilih merek dan seri motor.
 2. Pengguna mengisi data pelanggan dan nomor polisi.
@@ -37,7 +35,7 @@ Studi kasus: bengkel **EgazR Motor, Madiun**.
 
 Dugaan diurutkan dari rule dengan premis terbanyak (paling spesifik).
 
-## 🔢 Format Nomor Polisi
+## Format Nomor Polisi
 
 | Bagian | Ketentuan |
 |---|---|
@@ -47,7 +45,7 @@ Dugaan diurutkan dari rule dengan premis terbanyak (paling spesifik).
 
 Contoh: `ae1234xx` otomatis dirapikan menjadi `AE 1234 XX`.
 
-## 📚 Basis Pengetahuan
+## Basis Pengetahuan
 
 | Komponen | Jumlah |
 |---|---:|
@@ -59,11 +57,11 @@ Contoh: `ae1234xx` otomatis dirapikan menjadi `AE 1234 XX`.
 
 Daftar referensi dapat dilihat di halaman **Basis Pengetahuan** setelah login.
 
-## 🛠️ Teknologi
+## Teknologi
 
 HTML5, CSS3, dan JavaScript tanpa framework. Data disimpan di LocalStorage, dan pengujian memakai Node.js.
 
-## 🚀 Cara Menjalankan
+## Cara Menjalankan
 
 Persyaratan: Python 3 (atau server HTTP lokal lain) dan browser modern.
 
@@ -75,7 +73,7 @@ python -m http.server 8000
 
 Buka `http://localhost:8000`. Di Windows, bila `python` tidak dikenali, gunakan `py -m http.server 8000`.
 
-## 🔐 Akun Demo
+## Akun Demo
 
 | Peran | Username | Password |
 |---|---|---|
@@ -84,7 +82,7 @@ Buka `http://localhost:8000`. Di Windows, bila `python` tidak dikenali, gunakan 
 
 Akun ini hanya untuk demonstrasi.
 
-## 🧪 Pengujian
+## Pengujian
 
 Membutuhkan Node.js (versi LTS terbaru).
 
@@ -93,7 +91,7 @@ npm install
 npm test
 ```
 
-## 📁 Struktur Folder
+## Struktur Folder
 
 ```text
 motodiagnosa/
@@ -106,6 +104,6 @@ motodiagnosa/
 └── README.md
 ```
 
-## 🎓 Informasi Proyek
+## Informasi Proyek
 
 Proyek tugas UAS di bidang sistem pakar.
