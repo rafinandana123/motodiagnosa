@@ -24,7 +24,6 @@ Studi kasus: bengkel **EgazR Motor, Madiun**.
 - Melihat statistik dan seluruh riwayat diagnosis
 
 ### Antarmuka
-- Tema oranye hangat
 - Mode terang (bawaan) dan mode gelap
 - Tampilan responsif untuk komputer dan HP
 
@@ -106,14 +105,6 @@ motodiagnosa/
 ├── package.json
 └── README.md
 ```
-
-## ⚠️ Keterbatasan
-
-- Login berjalan di sisi browser, belum memakai autentikasi server.
-- Data tersimpan di LocalStorage, sehingga tidak tersinkron antarperangkat.
-- Hasil diagnosis adalah dugaan awal, bukan pengganti pemeriksaan mekanik.
-- Rule diagnosis disusun dari studi literatur, sedangkan urutan pemeriksaan dan pengelompokan sistem disusun penulis. Semuanya perlu divalidasi mekanik berpengalaman.
-- Validasi nomor polisi hanya memeriksa format, bukan keabsahan data kendaraan.
 
 ## 🎓 Informasi Proyek
 
